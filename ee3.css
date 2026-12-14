@@ -1,0 +1,116 @@
+@font-face {
+    font-family:'font1';
+    src: url('../font/InstagramSans.ttf');
+}
+@font-face {
+    font-family:'font1';
+    src: url('../font/InstagramSanLight.ttf');
+    font-weight:lighter;
+}
+@font-face {
+    font-family:'font1';
+    src: url('../font/InstagramSansBold.ttf');
+    font-weight:bold;
+}
+@font-face {
+    font-family:'font1';
+    src: url('../font/InstagramSansMedium.ttf');
+    font-weight:400;
+}
+@font-face {
+    font-family:'font1';
+    src: url('../font/InstagramSansHeadline.otf');
+    font-weight:bolder;
+}
+:root{
+    --bg:#fff;
+    --fg:#000;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'font1';
+}
+
+img{
+    position: relative;
+    width: 20%;
+    height: 20%;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(45deg, #FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5);
+}
+
+.mm{
+    width: 120px;
+    height: auto;
+    display: block;
+    opacity: 1;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 10px rgb(0,0,0,0,3));
+    position: relative;
+    z-index: 2;
+    position: relative;
+    left: 400px;
+    top: 20px;
+    
+    
+}
+
+.zarafe{
+    position: relative;
+    left: 200px;
+    top: 110px;
+    width: 50%;
+    border-radius:10px ;
+    border:1px solid #DBDBDB;
+    background-color: #FFFFFF;
+    height: 30px;
+     
+}
+
+.zarafe::placeholder{
+    color: #8e8e8e;
+}
+
+.password{
+    position: relative;
+    top: 120px;
+    width: 50%;
+    left: 200px;
+    border-radius: 10px;
+    border:1px solid #DBDBDB;
+    background-color: #FFFFFF;
+    height: 30px;
+}
+.password::placeholder{
+    color: #8e8e8e;
+    
+}
+
+
+
+.enterr{
+    position: relative;
+    top: 135px;
+    width: 50%;
+    left: 200px;
+    border-radius: 10px;
+    border: none;
+    background-color: #0095F6;
+    height: 30px;
+
+}
+
+.mmm{
+    position: relative;
+    top: 170px;
+    left: -100px;
+    color: #000;
+    height: auto;
+    width: 100px;
+}

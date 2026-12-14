@@ -1,0 +1,11 @@
+.enter{
+    position: relative;
+    top: 135px;
+    width: 50%;
+    left: 200px;
+    border-radius: 10px;
+    border: none;
+    background-color: #0095F6;
+    height: 30px;
+
+}

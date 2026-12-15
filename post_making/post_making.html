@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post editor</title>
+    <link rel="shortcut icon" href="../assets/img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/home.css">
+    <link rel="stylesheet" href="css/post_making.css">
+</head>
+<header>
+    <h1>Create Post</h1>
+    <a href="../index.html">
+        <svg width="32" height="32" viewBox="0 0 24 24"
+            fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19 12H5M12 19L5 12L12 5"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+        </svg>
+    </a>
+</header>
+<body>
+    <div class="uploadbox">
+        <div class="uploadplace">
+            <img src="img/icons8-photo-gallery-96.png" id="uploadicon">
+            <h2>Drag your photos and videos here</h2>
+            <button id="selectbtn">Select from device</button>
+            <input type="file" id="fileinput" accept="image/*,video/*" hidden>
+            <div id="preview"></div>
+        </div>
+        <button id="uploadbtn" hidden>Upload</button>
+    </div>
+</body>
+<script src="js/post_making.js"></script>
+</html>

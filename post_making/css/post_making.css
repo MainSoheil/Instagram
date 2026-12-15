@@ -1,0 +1,87 @@
+header{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #dbdbdb;
+}
+header a {
+    color: inherit;
+    text-decoration: none;
+}
+header svg{
+    position: absolute;
+    left: 25px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+.uploadbox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.uploadplace{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    border: 2px dashed #dbdbdb;
+    border-radius: 15px;
+    margin-top: 50px;
+    width: 400px;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+    max-height: 400px;
+    box-sizing: border-box;
+    justify-content: center;
+}
+.uploadplace.uploaded{
+    border-style: solid;
+}
+.uploadplace button{
+    outline: none;
+    border: none;
+    padding: 10px;
+    background-color: #0095F6;
+    border-radius: 5px;
+    transition: transform  0.2s ease, background-color 0.2s ease;
+}
+.uploadplace button:active{
+    transform: scale(0.9);
+    background-color: #057fd0;
+}
+#uploadbtn{
+    outline: none;
+    border: none;
+    padding: 10px;
+    background-color: #0095F6;
+    border-radius: 5px;
+    margin-top: 30px;
+    transition: transform  0.2s ease, background-color 0.2s ease;
+}
+#uploadbtn:active{
+    transform: scale(0.9);
+    background-color: #057fd0;
+}
+#preview {
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    position: absolute;
+    z-index: 2;
+    display: none;
+    border-radius: 13px;
+    overflow: hidden;
+}
+#preview.active {
+    display: block;
+}
+.preview-media {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}

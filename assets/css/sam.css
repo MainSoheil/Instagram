@@ -1,0 +1,148 @@
+@font-face {
+    font-family:'font1';
+    src: url('../font/InstagramSans.ttf');
+}
+:root{
+    --bg:#fff;
+    --fg:#000;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'font1';
+}
+.instagram {
+    font-family: 'font1';
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 50px;
+    line-height:40px;
+    margin: auto;
+}
+.camera{
+    font-size: 24px;
+    width: 30px;
+    height: 30px;
+}
+.pro{
+    font-size: 25px;
+    margin-left: 440px;
+    margin-top: 20px;
+}
+input{
+    width:350px;
+    padding: 10px 12px;
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 6px;
+    font-size: 18px;
+    color: #262626;
+    outline: none;
+    transition: border-color;
+    margin-top: 15px;
+    padding-left:15px;
+}
+.username{
+    margin-top: 25px;
+}
+.bio{
+    margin-top: 25px;
+}
+.input-group{
+    margin-top: 25px;
+}
+.instagram-select {
+    width: 350px;
+    height: auto;
+    padding: 10px 12px;
+    background-color: #fafafa;
+    border: 1px solid #dbdbdb;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #262626;
+    outline: none;
+    cursor: pointer;
+    appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%238e8e8e" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px;
+}
+
+.instagram-select:focus {
+    border-color: #a8a8a8;
+}
+
+.prodo{
+    margin-top: 25px;
+    margin-right: 100px;
+}
+.asli{
+    margin-left: 1000px;
+    width: 0%;
+    display:flex ;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.handle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2px;
+    margin-right: 790px ;
+    margin-left: 360px;
+    
+}
+.inputa{
+    width: 0%;
+    display: flex;
+    flex-direction: column;
+    margin-right: 1400px;
+    margin-left: 30px;
+
+}
+.pro{
+    margin-left: 63px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+
+}
+.image{
+    display: flex;
+    object-fit: cover;
+    flex-direction: row;
+    border-radius: 100%;
+} 
+.change{
+    margin-top: 5px;
+    margin-left: 750px;
+    width: 150px;
+    height: 40px;
+    border-radius: 2%;
+    background-color: aquamarine;
+    border: none;
+    font-size:17px ;
+}
+.change:hover{
+    background-color:#fff;
+}
+.cancel{
+        margin-top: 5px;
+    margin-left: 750px;
+    width: 150px;
+    height: 40px;
+    border-radius: 2%;
+    background-color: #a8a8a8;
+    border: none;
+    font-size:17px ;
+
+}
+.cancel:hover{
+    background-color:#fff;
+}
